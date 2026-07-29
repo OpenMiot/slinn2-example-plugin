@@ -1,0 +1,29 @@
+{
+    "manifestVersion": 1,
+    "type": "plugin",
+    "displayName": "Example",
+    "description": "Пример плагина для Slinn 2",
+    "zipSafe": true,
+    "version": {
+        "major": 1,
+        "minor": 0,
+        "patch": 0
+    },
+    "contributors": [
+        {
+            "name": "Mark Radin",
+            "email": "openmiot@gmail.com"
+        }
+    ],
+    "links": [
+        {
+            "displayName": "GitHub",
+            "url": "https://github.com/OpenMiot/slinn2_example_plugin"
+        }
+    ],
+    "plugin": {
+        "dispatchers": [
+            "dp"
+        ]
+    }
+}
